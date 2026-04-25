@@ -13,7 +13,7 @@ kind: CronJob
 metadata:
   name: nintendo-ticket-checker
 spec:
-  schedule: "0 * * * *"        # 每小時整點執行一次
+  schedule: "*/5 * * * *"      # 每 5 分鐘執行一次
   concurrencyPolicy: Forbid     # 避免同時跑兩個
   successfulJobsHistoryLimit: 3
   failedJobsHistoryLimit: 3
