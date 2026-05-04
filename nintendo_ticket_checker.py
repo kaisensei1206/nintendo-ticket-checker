@@ -21,7 +21,7 @@ CONFIG = {
     "gmail_address":      os.environ.get("GMAIL_ADDRESS",      "willyfan2230@gmail.com"),
     "gmail_app_password": os.environ.get("GMAIL_APP_PASSWORD", ""),
     "notify_email":       os.environ.get("NOTIFY_EMAIL",       "willyfan2230@gmail.com"),
-    "target_month": "2026-05",
+    "target_month": "2026-06",
     "ticket_url": "https://museum-tickets.nintendo.com/en/calendar",
 }
 # ─────────────────────────────────────────────────────────────────────
